@@ -1,7 +1,9 @@
-Nomi
-An open-source AI home companion that remembers important events using local computer vision. No cloud, fully private.
+Nomi is an open-source AI home companion that remembers important events using local computer vision. No cloud, fully private.
+
 What is Nomi?
+
 Nomi is a small device that sits in your living room and remembers what matters. Instead of recording video, it detects events like where you left your keys, when a package arrived, or if someone took your bag. Ask it a question and it tells you exactly what happened, with a timestamp and snapshot.
+
 Features
 
 Local object detection using YOLOv8
